@@ -1,0 +1,42 @@
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# macOS
+.DS_Store
+
+# Local audio and transcripts
+*.m4a
+*.wav
+*.mp3
+transcript.txt
+
+# Local Whisper installation and model files
+tools/whisper.cpp/
+*.bin
+*.gguf
+
+# Local databases and state
+*.db
+*.sqlite
+*.sqlite3
+state.json
+
+# Logs and temporary files
+*.log
+tmp/
+temp/
+
+# Editor
+.vscode/
+.idea/

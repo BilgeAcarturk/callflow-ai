@@ -1,0 +1,20 @@
+services:
+  postgres:
+    image: postgres:16
+    container_name: callflow-db
+    environment:
+      POSTGRES_USER: callflow
+      POSTGRES_PASSWORD: callflow_dev_password
+      POSTGRES_DB: callflow_ai
+    ports:
+      - "127.0.0.1:55434:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U callflow -d callflow_ai"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+volumes:
+  postgres_data:
