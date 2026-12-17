@@ -81,8 +81,6 @@ The current project is a development prototype, not a production-ready service.
 - Model evaluation currently uses a small synthetic dataset.
 - Whisper setup currently targets macOS.
 
-## Development
-
 ## Local Development Setup
 
 ### Requirements
@@ -96,7 +94,7 @@ The current project is a development prototype, not a production-ready service.
 ### 1. Clone the repository
 
 ```bash
-git clone <YOUR_REPOSITORY_URL>
+git clone https://github.com/BilgeAcarturk/callflow-ai.git
 cd callflow-ai
 ```
 
@@ -133,10 +131,12 @@ The example configuration uses local development credentials. Change them for an
 
 ### 5. Install Whisper
 
-From the repository root:
+From the backend directory, return to the repository root:
 
 ```bash
+cd ..
 bash scripts/setup-whisper.sh
+cd backend
 ```
 
 The script installs missing system dependencies on macOS and downloads the Whisper base model if necessary.
